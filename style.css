@@ -1,5 +1,5 @@
 /* MV Tradition — Identité visuelle */
- 
+
 :root {
     --papier: #f7f3e9;
     --creme: #eee5d3;
@@ -11,17 +11,17 @@
     --texte-secondaire: #685e52;
     --titre: Georgia, 'Times New Roman', serif;
 }
- 
+
 * {
     box-sizing: border-box;
 }
- 
+
 html {
     scroll-behavior: smooth;
     margin: 0;
     padding: 0;
 }
- 
+
 body {
     margin: 0;
     padding: 0;
@@ -31,51 +31,51 @@ body {
     font-size: 16px;
     line-height: 1.65;
 }
- 
+
 ::selection {
     background: var(--rouge);
     color: white;
 }
- 
+
 a {
     color: inherit;
 }
- 
+
 button, input, select {
     font: inherit;
 }
- 
+
 :focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 5px;
 }
- 
+
 h1, h2, h3, p {
     margin-top: 0;
 }
- 
+
 h1, h2, h3 {
     line-height: 1.08;
 }
- 
+
 h1, h2 {
     font-family: var(--titre);
     font-weight: normal;
 }
- 
+
 h1 em, h2 em {
     font-weight: normal;
 }
- 
+
 address {
     font-style: normal;
 }
- 
+
 .cadre {
     width: min(1200px, 88%);
     margin: 0 auto;
 }
- 
+
 .skip {
     position: absolute;
     top: -100px;
@@ -84,11 +84,11 @@ address {
     padding: 10px 20px;
     z-index: 20;
 }
- 
+
 .skip:focus {
     top: 10px;
 }
- 
+
 .etiquette {
     display: flex;
     align-items: center;
@@ -99,17 +99,17 @@ address {
     letter-spacing: 2px;
     margin-bottom: 24px;
 }
- 
+
 .trait {
     width: 30px;
     height: 1px;
     background: currentColor;
     flex-shrink: 0;
 }
- 
- 
+
+
 /* Boutons et liens */
- 
+
 .bouton {
     display: inline-flex;
     align-items: center;
@@ -125,31 +125,31 @@ address {
     cursor: pointer;
     transition: background-color .2s, color .2s, border-color .2s;
 }
- 
+
 .bouton span {
     font-size: 17px;
     line-height: 1;
     flex-shrink: 0;
 }
- 
+
 .bouton-rouge, .bouton-nav {
     background: var(--rouge);
     color: var(--papier);
 }
- 
+
 .bouton-rouge:hover, .bouton-nav:hover {
     background: var(--rouge-fonce);
 }
- 
+
 .bouton-clair {
     background: var(--papier);
     color: var(--rouge);
 }
- 
+
 .bouton-clair:hover {
     background: var(--creme);
 }
- 
+
 .lien-fleche {
     display: inline-flex;
     gap: 13px;
@@ -160,20 +160,20 @@ address {
     border-bottom: 1px solid currentColor;
     padding-bottom: 4px;
 }
- 
+
 .lien-fleche:hover {
     opacity: .8;
 }
- 
- 
+
+
 /* En-tête et navigation */
- 
+
 .site-header {
     background: var(--papier);
     border-top: none;
     margin: 0;
 }
- 
+
 .navigation {
     min-height: 94px;
     display: grid;
@@ -181,19 +181,19 @@ address {
     align-items: center;
     gap: 30px;
 }
- 
+
 .navigation .signature {
     justify-self: start;
 }
- 
+
 .navigation nav {
     justify-content: center;
 }
- 
+
 .navigation .bouton-nav {
     justify-self: end;
 }
- 
+
 .signature {
     display: inline-block;
     font: 30px/1 var(--titre);
@@ -202,11 +202,11 @@ address {
     color: var(--rouge);
     white-space: nowrap;
 }
- 
+
 .signature span {
     font-style: italic;
 }
- 
+
 .signature small {
     display: block;
     font: bold 9px/1.5 Arial, sans-serif;
@@ -214,34 +214,34 @@ address {
     letter-spacing: 2px;
     margin-top: 8px;
 }
- 
+
 nav {
     display: flex;
     align-items: center;
     gap: 34px;
 }
- 
+
 nav a {
     font-size: 13px;
     font-weight: bold;
     text-decoration: none;
     white-space: nowrap;
 }
- 
+
 nav a:hover {
     text-decoration: underline;
     text-underline-offset: 6px;
     color: var(--rouge);
 }
- 
- 
+
+
 /* Section d'accueil */
- 
+
 .accueil {
     background: var(--rouge);
     color: var(--papier);
 }
- 
+
 .accueil-grille {
     display: grid;
     grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
@@ -249,39 +249,39 @@ nav a:hover {
     align-items: center;
     padding: 72px 0 62px;
 }
- 
+
 .accueil-texte .etiquette {
     color: #e8cfaa;
 }
- 
+
 .accueil h1 {
     font-size: clamp(58px, 7.7vw, 116px);
     letter-spacing: -.065em;
     margin-bottom: 26px;
     line-height: .96;
 }
- 
+
 .accueil h1 em {
     color: #e5cda9;
 }
- 
+
 .accueil-intro {
     max-width: 430px;
     font-size: 15px;
     color: #f2e5d7;
     margin-bottom: 28px;
 }
- 
+
 .actions {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
     gap: 22px;
 }
- 
- 
+
+
 /* Affiche de la destination actuelle */
- 
+
 .affiche {
     background: var(--creme);
     color: var(--rouge);
@@ -289,7 +289,7 @@ nav a:hover {
     border: 1px solid #d5bd98;
     box-shadow: 9px 9px 0 rgba(43,15,12,.2);
 }
- 
+
 .affiche-entete, .affiche-bas {
     display: flex;
     align-items: center;
@@ -300,51 +300,51 @@ nav a:hover {
     font-weight: bold;
     text-transform: uppercase;
 }
- 
+
 .affiche-entete span:last-child,
 .affiche-bas span:last-child {
     text-align: right;
 }
- 
+
 .affiche-entete {
     border-bottom: 1px solid var(--or);
     padding-bottom: 12px;
 }
- 
+
 .affiche-bas {
     border-top: 1px solid var(--or);
     padding-top: 12px;
 }
- 
+
 .affiche-centre {
     padding: 27px 0 23px;
     text-align: center;
 }
- 
+
 .affiche-centre .etiquette {
     justify-content: center;
     margin: 23px 0 9px;
     font-size: 10px;
 }
- 
+
 .affiche-centre h2 {
     font-size: clamp(58px, 6.8vw, 100px);
     line-height: .9;
     letter-spacing: -.075em;
     margin-bottom: 14px;
 }
- 
+
 .affiche-centre h2 span {
     color: #ab7546;
 }
- 
+
 .affiche-legende {
     font-family: var(--titre);
     font-style: italic;
     margin-bottom: 4px;
     font-size: 17px;
 }
- 
+
 .arche {
     position: relative;
     width: 145px;
@@ -355,7 +355,7 @@ nav a:hover {
     border-radius: 80px 80px 0 0;
     background: #e3cda9;
 }
- 
+
 .soleil {
     position: absolute;
     top: 25px;
@@ -366,33 +366,33 @@ nav a:hover {
     border-radius: 50%;
     background: #aa6743;
 }
- 
+
 .horizon {
     position: absolute;
     width: 100%;
     top: 90px;
     border-top: 1px solid #ad8762;
 }
- 
+
 .dune {
     position: absolute;
     width: 180px;
     height: 180px;
     transform: rotate(45deg);
 }
- 
+
 .dune-a {
     background: #a65d42;
     left: -88px;
     top: 113px;
 }
- 
+
 .dune-b {
     background: var(--rouge);
     right: -80px;
     top: 126px;
 }
- 
+
 .accueil-bas {
     border-top: 1px solid #aa7770;
     display: flex;
@@ -403,31 +403,31 @@ nav a:hover {
     letter-spacing: 1.5px;
     text-transform: uppercase;
 }
- 
+
 .accueil-bas a {
     text-decoration: none;
 }
- 
+
 .accueil-bas a:hover {
     text-decoration: underline;
 }
- 
- 
+
+
 /* Présentation du concept */
- 
+
 .concept {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: 40px;
     padding: 100px 0;
 }
- 
+
 .concept > .etiquette {
     align-self: start;
     color: var(--rouge);
     margin-top: 12px;
 }
- 
+
 .concept h2,
 .menu-entete h2,
 .destination h2 {
@@ -435,32 +435,32 @@ nav a:hover {
     letter-spacing: -.045em;
     margin-bottom: 25px;
 }
- 
+
 .concept h2 em,
 .menu-entete h2 em {
     color: var(--rouge);
 }
- 
+
 .concept p:not(.etiquette) {
     max-width: 620px;
     color: var(--texte-secondaire);
     font-size: 17px;
 }
- 
+
 .concept .lien-fleche {
     color: var(--rouge);
 }
- 
- 
+
+
 /* Carte du restaurant */
- 
+
 .menu-section {
     background: #fffdf7;
     border-top: 1px solid var(--ligne);
     border-bottom: 1px solid var(--ligne);
     padding: 78px 0 55px;
 }
- 
+
 .menu-entete {
     display: grid;
     grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr);
@@ -468,33 +468,33 @@ nav a:hover {
     align-items: end;
     margin-bottom: 44px;
 }
- 
+
 .menu-entete .etiquette {
     color: var(--rouge);
 }
- 
+
 .menu-entete h2 {
     margin-bottom: 0;
 }
- 
+
 .menu-entete > p {
     color: var(--texte-secondaire);
     margin-bottom: 5px;
     max-width: 42ch;
 }
- 
+
 .menu-grille {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 34px;
     align-items: start;
 }
- 
+
 .categorie {
     border-top: 2px solid var(--rouge);
     min-width: 0;
 }
- 
+
 .categorie-titre {
     min-height: 92px;
     display: flex;
@@ -502,14 +502,14 @@ nav a:hover {
     align-items: center;
     border-bottom: 1px solid var(--ligne);
 }
- 
+
 .numero {
     font-size: 11px;
     color: var(--rouge);
     font-weight: bold;
     letter-spacing: 1px;
 }
- 
+
 .categorie h3 {
     font-family: var(--titre);
     font-size: 26px;
@@ -517,14 +517,14 @@ nav a:hover {
     margin: 0;
     letter-spacing: -.6px;
 }
- 
- 
+
+
 /* Présentation et ouverture des plats */
- 
+
 .plat {
     border-bottom: 1px solid var(--ligne);
 }
- 
+
 .plat summary {
     padding: 18px 0;
     min-height: 60px;
@@ -538,16 +538,16 @@ nav a:hover {
     cursor: pointer;
     list-style: none;
 }
- 
+
 .plat summary::-webkit-details-marker {
     display: none;
 }
- 
+
 .plat summary:hover,
 .plat[open] summary {
     color: var(--rouge);
 }
- 
+
 .plus {
     width: 27px;
     height: 27px;
@@ -557,7 +557,7 @@ nav a:hover {
     position: relative;
     transition: background-color .2s;
 }
- 
+
 .plus::before,
 .plus::after {
     content: '';
@@ -569,35 +569,35 @@ nav a:hover {
     transform: translate(-50%, -50%);
     background: currentColor;
 }
- 
+
 .plus::after {
     transform: translate(-50%, -50%) rotate(90deg);
 }
- 
+
 .plat[open] .plus::after {
     display: none;
 }
- 
+
 .plat[open] .plus {
     background: var(--creme);
 }
- 
+
 .plat-detail {
     font-size: 14px;
     color: var(--texte-secondaire);
     padding: 0 0 15px;
 }
- 
+
 .plat-detail p {
     margin-bottom: 9px;
 }
- 
+
 .plat-detail .prix {
     color: var(--rouge);
     font-weight: bold;
     margin-bottom: 0;
 }
- 
+
 .menu-bas {
     display: flex;
     justify-content: space-between;
@@ -605,51 +605,51 @@ nav a:hover {
     gap: 22px;
     margin-top: 42px;
 }
- 
+
 .menu-bas .bouton {
     flex-shrink: 0;
 }
- 
+
 .menu-bas p {
     font-family: var(--titre);
     font-size: 18px;
     font-style: italic;
     margin: 0;
 }
- 
- 
+
+
 /* Prochaine destination */
- 
+
 .destination {
     background: var(--creme);
     padding: 75px 0;
 }
- 
+
 .destination-grille {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
     align-items: center;
     gap: 70px;
 }
- 
+
 .destination .etiquette,
 .destination h2 em,
 .destination .lien-fleche {
     color: var(--rouge);
 }
- 
+
 .destination p:not(.etiquette) {
     color: var(--texte-secondaire);
     max-width: 440px;
 }
- 
+
 .billet {
     color: var(--papier);
     background: var(--rouge);
     padding: 25px 28px;
     box-shadow: 7px 7px 0 #d9c8ac;
 }
- 
+
 .billet-haut {
     display: flex;
     justify-content: space-between;
@@ -661,7 +661,7 @@ nav a:hover {
     border-bottom: 1px solid #ab7770;
     padding-bottom: 15px;
 }
- 
+
 .billet-centre {
     display: flex;
     justify-content: space-between;
@@ -671,12 +671,12 @@ nav a:hover {
     font: normal clamp(26px, 3.2vw, 44px)/1.1 var(--titre);
     letter-spacing: -1px;
 }
- 
+
 .billet-centre strong {
     font-weight: normal;
     font-style: italic;
 }
- 
+
 .billet-bas {
     display: flex;
     justify-content: space-between;
@@ -688,51 +688,51 @@ nav a:hover {
     text-transform: uppercase;
     letter-spacing: 1px;
 }
- 
+
 .billet-bas > span:last-child {
     text-align: right;
 }
- 
+
 .billet-bas strong {
     font-size: 14px;
     color: var(--papier);
     text-transform: none;
     letter-spacing: 0;
 }
- 
- 
+
+
 /* Page de réservation */
- 
+
 .reservation-intitule {
     background: var(--rouge);
     color: var(--papier);
     padding: 34px 0 38px;
 }
- 
+
 .reservation-intitule .cadre {
     display: grid;
     grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
     column-gap: 55px;
     align-items: center;
 }
- 
+
 .reservation-intitule .etiquette {
     color: #e8cfaa;
     grid-column: 1 / -1;
     margin-bottom: 16px;
 }
- 
+
 .reservation-intitule h1 {
     font-size: clamp(48px, 5.2vw, 76px);
     letter-spacing: -.05em;
     margin-bottom: 0;
     line-height: 1.04;
 }
- 
+
 .reservation-intitule h1 em {
     color: #e5cda9;
 }
- 
+
 .reservation-intitule p:last-child {
     margin: 0;
     color: #f2e5d7;
@@ -741,7 +741,7 @@ nav a:hover {
     border-left: 1px solid #aa7770;
     font-size: 16px;
 }
- 
+
 .reservation-grille {
     display: grid;
     grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
@@ -749,62 +749,62 @@ nav a:hover {
     align-items: start;
     padding: 38px 0 65px;
 }
- 
- 
+
+
 /* Formulaire de réservation */
- 
+
 .formulaire-carte {
     background: #fffdf7;
     border: 1px solid var(--ligne);
     padding: clamp(20px, 3vw, 36px);
     min-width: 0;
 }
- 
+
 .formulaire-carte .etiquette,
 .horaires .etiquette {
     color: var(--rouge);
     margin-bottom: 15px;
 }
- 
+
 .formulaire-carte h2,
 .horaires h2 {
     font-size: clamp(31px, 3.5vw, 45px);
     letter-spacing: -.04em;
     margin-bottom: 18px;
 }
- 
+
 .note {
     font-size: 13px;
     line-height: 1.6;
     color: var(--texte-secondaire);
 }
- 
+
 .form-grille {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px 18px;
     margin: 28px 0;
 }
- 
+
 .champ {
     display: flex;
     flex-direction: column;
     min-width: 0;
 }
- 
+
 .champ label {
     font-size: 13px;
     font-weight: bold;
     margin-bottom: 7px;
 }
- 
- 
+
+
 /* Le dernier champ occupe toute la ligne */
- 
+
 .form-grille .champ:last-child {
     grid-column: 1 / -1;
 }
- 
+
 .champ input,
 .champ select {
     width: 100%;
@@ -818,23 +818,23 @@ nav a:hover {
     min-height: 48px;
     font-size: 14px;
 }
- 
+
 .champ input[type="date"] {
     max-width: 100%;
 }
- 
+
 .champ input:focus,
 .champ select:focus {
     border-color: var(--rouge);
 }
- 
+
 .champ small {
     display: block;
     font-size: 11px;
     color: var(--texte-secondaire);
     margin-top: 7px;
 }
- 
+
 form .bouton {
     width: 100%;
     position: relative;
@@ -842,46 +842,46 @@ form .bouton {
     padding-inline: 38px;
     text-align: center;
 }
- 
+
 form .bouton span {
     position: absolute;
     right: 16px;
 }
- 
- 
+
+
 /* Informations pratiques et horaires */
- 
+
 .horaires {
     padding: calc(clamp(20px, 3vw, 36px) + 1px) 0 20px;
     min-width: 0;
 }
- 
+
 .horaires h3 {
     font-family: var(--titre);
     font-size: 23px;
     font-weight: normal;
     margin: 22px 0 10px;
 }
- 
+
 .horaires p,
 .horaires address {
     color: var(--texte-secondaire);
     margin-bottom: 10px;
 }
- 
+
 .horaires hr {
     border: 0;
     border-top: 1px solid var(--ligne);
     margin: 27px 0;
 }
- 
+
 .horaires .lien-fleche {
     color: var(--rouge);
 }
- 
- 
+
+
 /* Confirmation de la simulation de réservation */
- 
+
 .confirmation {
     display: none;
     border-left: 3px solid var(--rouge);
@@ -889,43 +889,43 @@ form .bouton span {
     padding: 20px;
     margin-top: 25px;
 }
- 
+
 .confirmation:target,
 .confirmation.visible {
     display: block;
 }
- 
+
 .confirmation h3 {
     font: 26px var(--titre);
     margin-bottom: 10px;
     color: var(--rouge);
 }
- 
+
 .confirmation .lien-fleche {
     color: var(--rouge);
 }
- 
- 
+
+
 /* Pied de page commun aux deux pages */
- 
+
 .site-footer {
     background: #28221e;
     color: var(--papier);
     padding: 55px 0 20px;
 }
- 
+
 .pied-grille {
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr) minmax(0, 1fr);
     gap: 35px;
     padding-bottom: 36px;
 }
- 
+
 .site-footer .signature {
     color: var(--papier);
     margin-bottom: 15px;
 }
- 
+
 .site-footer h2 {
     font-size: 11px;
     letter-spacing: 1.8px;
@@ -935,22 +935,22 @@ form .bouton span {
     margin-bottom: 16px;
     color: #e5cda9;
 }
- 
+
 .site-footer p,
 .site-footer address {
     font-size: 14px;
     color: #e0d7ca;
     margin-bottom: 8px;
 }
- 
+
 .site-footer .discret {
     font-size: 11px;
 }
- 
+
 .site-footer .lien-fleche {
     color: var(--papier);
 }
- 
+
 .pied-bas {
     padding-top: 19px;
     border-top: 1px solid #63554a;
@@ -959,75 +959,75 @@ form .bouton span {
     align-items: start;
     gap: 20px;
 }
- 
+
 .pied-bas p {
     font-size: 10px;
     color: #d2c7ba;
 }
- 
+
 .pied-bas p:last-child {
     text-align: right;
 }
- 
- 
+
+
 /* Responsive : adaptation aux tablettes */
- 
+
 @media (max-width: 900px) {
- 
+
     .navigation {
         gap: 18px;
     }
- 
+
     nav {
         gap: 17px;
     }
- 
+
     .accueil-grille {
         gap: 40px;
     }
- 
+
     .accueil h1 {
         font-size: clamp(52px, 8vw, 85px);
     }
- 
+
     .menu-grille {
         gap: 24px;
     }
- 
+
     .categorie h3 {
         font-size: 22px;
     }
- 
+
     .destination-grille {
         gap: 35px;
     }
- 
+
     .reservation-grille,
     .reservation-intitule .cadre {
         gap: 35px;
     }
- 
+
     .reservation-intitule .cadre {
         row-gap: 0;
     }
- 
+
 }
- 
- 
+
+
 /* Réorganisation de la navigation */
- 
+
 @media (max-width: 800px) {
- 
+
     .navigation {
         grid-template-columns: minmax(0, 1fr) auto;
         gap: 16px 10px;
         padding: 17px 0;
     }
- 
+
     .navigation .signature {
         font-size: 26px;
     }
- 
+
     .navigation nav {
         grid-row: 2;
         grid-column: 1 / -1;
@@ -1036,7 +1036,7 @@ form .bouton span {
         border-top: 1px solid var(--ligne);
         padding-top: 12px;
     }
- 
+
     .bouton-nav {
         grid-row: 1;
         grid-column: 2;
@@ -1044,18 +1044,18 @@ form .bouton span {
         min-height: 40px;
         gap: 8px;
     }
- 
+
 }
- 
- 
+
+
 /* Responsive : adaptation aux téléphones */
- 
+
 @media (max-width: 700px) {
- 
+
     .cadre {
         width: 88%;
     }
- 
+
     .accueil-grille,
     .concept,
     .menu-entete,
@@ -1064,170 +1064,170 @@ form .bouton span {
     .reservation-grille {
         grid-template-columns: 1fr;
     }
- 
+
     .accueil-grille {
         padding: 42px 0 34px;
         gap: 35px;
     }
- 
+
     .accueil h1 {
         font-size: clamp(56px, 12vw, 86px);
     }
- 
+
     .affiche {
         max-width: 440px;
         width: 100%;
         margin: auto;
     }
- 
+
     .affiche-centre h2 {
         font-size: 75px;
     }
- 
+
     .accueil-bas {
         font-size: 9px;
         letter-spacing: .5px;
     }
- 
+
     .concept {
         padding: 57px 0;
         gap: 12px;
     }
- 
+
     .concept > .etiquette {
         margin: 0;
     }
- 
+
     .menu-section {
         padding: 55px 0 40px;
     }
- 
+
     .menu-entete {
         gap: 15px;
         margin-bottom: 30px;
     }
- 
+
     .menu-grille {
         gap: 32px;
     }
- 
+
     .categorie-titre {
         min-height: 60px;
     }
- 
+
     .menu-bas {
         align-items: flex-start;
         flex-direction: column;
     }
- 
+
     .destination {
         padding: 52px 0;
     }
- 
+
     .billet-centre {
         font-size: 36px;
     }
- 
+
     .reservation-intitule {
         padding: 30px 0;
     }
- 
+
     .reservation-intitule .cadre {
         grid-template-columns: minmax(0, 1fr);
         gap: 0;
     }
- 
+
     .reservation-intitule h1 {
         font-size: clamp(43px, 9vw, 62px);
         margin-bottom: 16px;
     }
- 
+
     .reservation-intitule p:last-child {
         padding-left: 0;
         border-left: 0;
         margin-bottom: 0;
     }
- 
+
     .reservation-grille {
         padding: 35px 0 50px;
         gap: 20px;
     }
- 
+
     .horaires {
         padding: 20px 0;
     }
- 
+
     .pied-grille {
         grid-template-columns: 1fr;
         gap: 24px;
     }
- 
+
     .pied-bas {
         flex-direction: column;
         gap: 4px;
     }
- 
+
     .pied-bas p:last-child {
         text-align: left;
     }
- 
+
 }
- 
- 
+
+
 /* Adaptation aux petits téléphones */
- 
+
 @media (max-width: 420px) {
- 
+
     .form-grille {
         grid-template-columns: minmax(0, 1fr);
     }
- 
+
     .champ select {
         font-size: 13px;
         padding-inline: 8px;
     }
- 
+
     .navigation nav a {
         font-size: 12px;
     }
- 
+
     .actions {
         gap: 15px;
     }
- 
+
     .affiche {
         padding: 16px;
     }
- 
+
     .affiche-entete,
     .affiche-bas {
         font-size: 9px;
         letter-spacing: .5px;
     }
- 
+
     .billet {
         padding: 18px;
     }
- 
+
     .billet-centre {
         font-size: 28px;
     }
- 
+
 }
- 
- 
+
+
 /* Accessibilité : réduction des animations */
- 
+
 @media (prefers-reduced-motion: reduce) {
- 
+
     html {
         scroll-behavior: auto;
     }
- 
+
     *,
     *::before,
     *::after {
         transition: none !important;
     }
- 
+
 }
