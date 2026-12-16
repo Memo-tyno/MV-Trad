@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simulez une réservation chez MV Tradition, restaurant fictif à Paris.">
+    <meta name="theme-color" content="#742e2c">
+    <title>Réserver une table | MV Tradition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+        <div class="navigation cadre">
+            <a class="signature" href="index.html">MV <span>Tradition</span><small>Paris · Table du monde</small></a>
+            <nav aria-label="Navigation principale">
+                <a href="index.html#concept">La maison</a>
+                <a href="index.html#menu">La carte</a>
+                <a href="index.html#destination">Les escales</a>
+            </nav>
+            <a class="bouton bouton-nav" href="reservation.html" aria-current="page">Réserver <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+    <main id="contenu" class="reservation">
+        <section class="reservation-intitule">
+            <div class="cadre">
+                <p class="etiquette"><span class="trait"></span> Paris · MV Tradition</p>
+                <h1>Une place<br><em>à notre table.</em></h1>
+                <p>Un déjeuner, un dîner, une nouvelle escale à découvrir.</p>
+            </div>
+        </section>
+        <div class="cadre reservation-grille">
+            <section class="formulaire-carte" aria-labelledby="titre-formulaire">
+                <p class="etiquette"><span class="trait"></span> Votre visite</p>
+                <h2 id="titre-formulaire">Réserver une table</h2>
+                <p class="note">Projet étudiant : utilisez des informations fictives. Aucune donnée n'est transmise ni enregistrée et aucune table n'est réellement réservée.</p>
+                <!-- Sans attribut name, les données ne sont pas incluses dans l'URL. -->
+                <form action="reservation.html#confirmation" method="get" autocomplete="off">
+                    <div class="form-grille">
+                        <div class="champ">
+                            <label for="nom">Nom</label>
+                            <input id="nom" required="" type="text"/>
+                        </div>
+
+                        <div class="champ">
+                            <label for="prenom">Prénom</label>
+                            <input id="prenom" required="" type="text"/>
+                        </div>
+
+                        <div class="champ">
+                            <label for="email">Adresse email</label>
+                            <input id="email" required="" type="email"/>
+                        </div>
+
+                        <div class="champ">
+                            <label for="telephone">Téléphone</label>
+                            <input id="telephone" required="" type="tel"/>
+                        </div>
+
+                        <div class="champ">
+                            <label for="date">Date de réservation</label>
+                            <input aria-describedby="jours" id="date" required="" type="date"/>
+                            <small id="jours">Choisissez une date du lundi au vendredi.</small>
+                        </div>
+
+                        <div class="champ">
+                            <label for="heure">Heure de réservation</label>
+                            <select id="heure" required="">
+                             <option value="">
+                              Choisir un horaire
+                             </option>
+                             <optgroup label="Service du midi">
+                              <option value="11:30">
+                               11h30
+                              </option>
+                              <option value="12:00">
+                               12h00
+                              </option>
+                              <option value="12:30">
+                               12h30
+                              </option>
+                              <option value="13:00">
+                               13h00
+                              </option>
+                              <option value="13:30">
+                               13h30
+                              </option>
+                              <option value="14:00">
+                               14h00
+                              </option>
+                             </optgroup>
+                             <optgroup label="Service du soir">
+                              <option value="19:00">
+                               19h00
+                              </option>
+                              <option value="19:30">
+                               19h30
+                              </option>
+                              <option value="20:00">
+                               20h00
+                              </option>
+                              <option value="20:30">
+                               20h30
+                              </option>
+                              <option value="21:00">
+                               21h00
+                              </option>
+                              <option value="21:30">
+                               21h30
+                              </option>
+                              <option value="22:00">
+                               22h00
+                              </option>
+                              <option value="22:30">
+                               22h30
+                              </option>
+                              <option value="23:00">
+                               23h00
+                              </option>
+                             </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="champ">
+                            <label for="personnes">Nombre de personnes</label>
+                            <select id="personnes" required="">
+                             <option value="">
+                              Choisir le nombre de personnes
+                             </option>
+                             <option value="1">
+                              1 personne
+                             </option>
+                             <option value="2">
+                              2 personnes
+                             </option>
+                             <option value="3">
+                              3 personnes
+                             </option>
+                             <option value="4">
+                              4 personnes
+                             </option>
+                             <option value="5">
+                              5 personnes
+                             </option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="bouton bouton-rouge" type="submit">Simuler ma réservation <span aria-hidden="true">↗</span></button>
+                </form>
+                <section id="confirmation" class="confirmation" tabindex="-1" aria-live="polite">
+                    <h3>Simulation terminée</h3>
+                    <p>Merci de votre intérêt pour MV Tradition ! Aucune table n'a réellement été réservée.</p>
+                    <a class="lien-fleche" href="index.html">Retour à l'accueil <span aria-hidden="true">↗</span></a>
+                </section>
+            </section>
+            <aside class="horaires">
+                <p class="etiquette"><span class="trait"></span> Informations pratiques</p>
+                <h2>Avant de venir.</h2>
+                <h3>Nos horaires</h3>
+                <p>Du lundi au vendredi</p>
+                <p>Midi · 11h30 – 14h30<br>Soir · 19h00 – 23h30</p>
+                <p>Samedi et dimanche : fermé</p>
+                <hr>
+                <h3>Notre adresse</h3>
+                <address>12 rue des Escales<br>75011 Paris</address>
+                <p class="note">Adresse fictive.</p>
+                <hr>
+                <h3>Cette semaine : l'Égypte</h3>
+                <p>Découvrez notre carte avant votre visite.</p>
+                <a class="lien-fleche" href="index.html#menu">Voir la carte <span aria-hidden="true">↗</span></a>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="cadre pied-grille">
+            <div>
+                <a class="signature" href="index.html">MV <span>Tradition</span><small>Paris · Table du monde</small></a>
+                <p>Mange au centre de la carte.</p>
+            </div>
+            <div>
+                <h2>Nous trouver</h2>
+                <address>12 rue des Escales<br>75011 Paris</address>
+                <p class="discret">Adresse fictive</p>
+            </div>
+            <div>
+                <h2>À votre table</h2>
+                <p>Du lundi au vendredi<br>11h30 – 14h30 · 19h00 – 23h30</p>
+                <a class="lien-fleche" href="reservation.html">Réserver une table <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        <div class="cadre pied-bas">
+            <p>© 2026 MV Tradition · Projet étudiant fictif</p>
+            <p>Certificat MV Tradition – Authenticité et découverte culinaire (mention fictive, non officielle)</p>
+        </div>
+    </footer>
+    <!-- Un peu de JavaScript uniquement pour contrôler la date et afficher la simulation. -->
+    <script>
+        {
+            const formulaire = document.querySelector("form");
+            const date = document.getElementById("date");
+            const confirmation = document.getElementById("confirmation");
+            const aujourdHui = new Date();
+            date.min = aujourdHui.getFullYear() + "-" +
+                String(aujourdHui.getMonth() + 1).padStart(2, "0") + "-" +
+                String(aujourdHui.getDate()).padStart(2, "0");
+
+            function verifierDate() {
+                const jour = new Date(date.value + "T12:00:00").getDay();
+                date.setCustomValidity(jour === 0 || jour === 6 ?
+                    "Le restaurant est fermé le week-end." : "");
+            }
+            date.addEventListener("input", verifierDate);
+            formulaire.addEventListener("submit", function (event) {
+                event.preventDefault();
+                verifierDate();
+                if (!formulaire.reportValidity()) return;
+                confirmation.classList.add("visible");
+                confirmation.focus();
+            });
+        }
+    </script>
+</body>
+</html>
