@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Une semaine, un pays. Découvrez la carte égyptienne de MV Tradition, restaurant fictif à Paris.">
+    <meta name="theme-color" content="#742e2c">
+    <title>Voyage culinaire à Paris | MV Tradition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+        <div class="navigation cadre">
+            <a class="signature" href="index.html" aria-current="page">MV <span>Tradition</span><small>Paris · Table du monde</small></a>
+            <nav aria-label="Navigation principale">
+                <a href="#concept">La maison</a>
+                <a href="#menu">La carte</a>
+                <a href="#destination">Les escales</a>
+            </nav>
+            <a class="bouton bouton-nav" href="reservation.html">Réserver <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+    <main id="contenu">
+        <!-- L'accueil : une composition typographique, sans photographie. -->
+        <section class="accueil" aria-labelledby="titre-accueil">
+            <div class="cadre accueil-grille">
+                <div class="accueil-texte">
+                    <p class="etiquette"><span class="trait"></span> Une semaine, une destination</p>
+                    <h1 id="titre-accueil">Mange au<br>centre de<br><em>la carte.</em></h1>
+                    <p class="accueil-intro">À Paris, une table ouverte sur le monde. Chaque semaine, un pays prend place dans nos assiettes, à travers ses spécialités traditionnelles.</p>
+                    <div class="actions">
+                        <a class="bouton bouton-clair" href="reservation.html">Réserver une table <span aria-hidden="true">↗</span></a>
+                        <a class="lien-fleche" href="#menu">Découvrir la carte <span aria-hidden="true">↓</span></a>
+                    </div>
+                </div>
+                <div class="affiche">
+                    <div class="affiche-entete"><span>Le carnet des escales</span><span>N° 01</span></div>
+                    <div class="affiche-centre">
+                        <div class="arche" aria-hidden="true"><div class="soleil"></div><div class="horizon"></div><div class="dune dune-a"></div><div class="dune dune-b"></div></div>
+                        <p class="etiquette">Destination de la semaine</p>
+                        <h2>Égypte<span>.</span></h2>
+                        <p class="affiche-legende">Le Caire · La vallée du Nil</p>
+                    </div>
+                    <div class="affiche-bas"><span>14 — 18 déc. 2026</span><span>Paris → Égypte</span></div>
+                </div>
+            </div>
+            <div class="cadre accueil-bas"><span>48°51′ N · Paris, France</span><a href="#concept">L'esprit de la maison <span aria-hidden="true">↓</span></a></div>
+        </section>
+
+        <!-- Le concept : une identité qui ne dépend pas du pays. -->
+        <section class="concept cadre" id="concept">
+            <p class="etiquette"><span class="trait"></span> L'esprit de la maison</p>
+            <div>
+                <h2>La même adresse.<br><em>Un autre horizon.</em></h2>
+                <p>Pas besoin de prendre l'avion pour changer de décor. Chez MV Tradition, le voyage commence à table : une carte courte, des recettes traditionnelles et le plaisir de découvrir un nouveau pays, semaine après semaine.</p>
+                <a class="lien-fleche" href="#menu">Cette semaine, cap sur l'Égypte <span aria-hidden="true">↓</span></a>
+            </div>
+        </section>
+
+        <!-- La carte reste interactive grâce à details et summary, sans JavaScript. -->
+        <section id="menu" class="menu-section">
+            <div class="cadre">
+                <div class="menu-entete">
+                    <div>
+                        <p class="etiquette"><span class="trait"></span> Escale 01 · Égypte</p>
+                        <h2>Notre carte<br><em>de la semaine.</em></h2>
+                    </div>
+                    <p>Des saveurs du Caire aux grands classiques de la maison. Sélectionnez un plat pour découvrir sa composition et son prix.</p>
+                </div>
+                <div class="menu-grille">
+                <section class="categorie">
+                    <div class="categorie-titre"><span class="numero">01 /</span><h3>Entrées</h3></div>
+                    <details class="plat">
+                        <summary>Taameya<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Falafels égyptiens préparés à base de fèves.</p>
+                            <p class="prix">Prix : 6 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Houmous<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Purée de pois chiches au sésame.</p>
+                            <p class="prix">Prix : 6 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Baba ganoush<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Aubergines grillées et crème de sésame.</p>
+                            <p class="prix">Prix : 7 €</p>
+                        </div>
+                    </details>
+                </section>
+
+                <section class="categorie">
+                    <div class="categorie-titre"><span class="numero">02 /</span><h3>Plats traditionnels</h3></div>
+                    <details class="plat">
+                        <summary>Koshari<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Riz, lentilles, pâtes et sauce tomate.</p>
+                            <p class="prix">Prix : 15 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Hawawshi<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Pain égyptien farci à la viande épicée.</p>
+                            <p class="prix">Prix : 17 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Kofta<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Brochettes de viande hachée et épicée.</p>
+                            <p class="prix">Prix : 19 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Molokhia<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Poulet, riz et sauce aux feuilles de corète.</p>
+                            <p class="prix">Prix : 18 €</p>
+                        </div>
+                    </details>
+                </section>
+
+                <section class="categorie">
+                    <div class="categorie-titre"><span class="numero">03 /</span><h3>Desserts</h3></div>
+                    <details class="plat">
+                        <summary>Tiramisu<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Dessert au mascarpone et au café.</p>
+                            <p class="prix">Prix : 7 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Glace<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Deux boules de glace au choix.</p>
+                            <p class="prix">Prix : 5 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Crème brûlée<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Crème vanillée avec une couche caramélisée.</p>
+                            <p class="prix">Prix : 7 €</p>
+                        </div>
+                    </details>
+                    <details class="plat">
+                        <summary>Basboussa<span class="plus" aria-hidden="true"></span></summary>
+                        <div class="plat-detail">
+                            <p>Gâteau traditionnel égyptien à la semoule.</p>
+                            <p class="prix">Prix : 6 €</p>
+                        </div>
+                    </details>
+                </section>
+
+                </div>
+                <div class="menu-bas"><p>Une entrée, un plat, une douceur : à vous de composer votre voyage.</p><a class="bouton bouton-rouge" href="reservation.html">À table <span aria-hidden="true">↗</span></a></div>
+            </div>
+        </section>
+
+        <section class="destination" id="destination">
+            <div class="cadre destination-grille">
+                <div>
+                    <p class="etiquette"><span class="trait"></span> À suivre · Escale 02</p>
+                    <h2>Prochain arrêt,<br><em>la Suisse.</em></h2>
+                    <p>Le <time datetime="2026-12-21">lundi 21 décembre 2026</time>, une nouvelle carte nous emmène au-delà des Alpes.</p>
+                    <a class="lien-fleche" href="reservation.html">Préparer votre prochaine visite <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="billet">
+                    <div class="billet-haut"><span>MV Tradition</span><span>ESCALE 02</span></div>
+                    <div class="billet-centre"><span>Paris</span><span aria-hidden="true">⟶</span><strong>Suisse</strong></div>
+                    <div class="billet-bas"><span>Départ<br><strong>21.12.26</strong></span><span>À destination<br><strong>De votre table</strong></span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="cadre pied-grille">
+            <div>
+                <a class="signature" href="index.html">MV <span>Tradition</span><small>Paris · Table du monde</small></a>
+                <p>Mange au centre de la carte.</p>
+            </div>
+            <div>
+                <h2>Nous trouver</h2>
+                <address>12 rue des Escales<br>75011 Paris</address>
+                <p class="discret">Adresse fictive</p>
+            </div>
+            <div>
+                <h2>À votre table</h2>
+                <p>Du lundi au vendredi<br>11h30 – 14h30 · 19h00 – 23h30</p>
+                <a class="lien-fleche" href="reservation.html">Réserver une table <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        <div class="cadre pied-bas">
+            <p>© 2026 MV Tradition · Projet étudiant fictif</p>
+            <p>Certificat MV Tradition – Authenticité et découverte culinaire (mention fictive, non officielle)</p>
+        </div>
+    </footer>
+</body>
+</html>
